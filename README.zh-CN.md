@@ -4,7 +4,7 @@
 
 **以可学习逻辑突触连接脉冲时间动力学。**
 
-本项目基于 PyTorch 与 SpikingJelly，将可微逻辑树突触与 LIF/IF 神经元结合。逻辑层基于 [Conv-DLGN](https://github.com/13710833172/Conv-DLGN) 实现，脉冲神经元与替代梯度使用 [SpikingJelly](https://github.com/fangwei123456/spikingjelly)。底层方法来源见[引用说明](REFERENCE_NOTES.md)。
+本项目基于 PyTorch 与 SpikingJelly，将可微逻辑树突触与 LIF/IF 神经元结合。逻辑层基于 [Conv-DLGN](https://github.com/Lina-0209/Conv-DLGN) 实现，脉冲神经元与替代梯度使用 [SpikingJelly](https://github.com/fangwei123456/spikingjelly)。底层方法来源见[引用说明](REFERENCE_NOTES.md)。
 
 ## 摘要
 
@@ -41,7 +41,7 @@ $M$ 为每个类别对应的输出数。该模型将可离散突触与膜电位�
 | `logic_snn` | 静态图像，重复时间步 | 静态图像，重复时间步 | — |
 | `conv_snn` | 常规基线 | 常规基线 | 事件帧基线 |
 
-CIFAR10-DVS 实验使用 **`conv_snn`** 与事件聚合帧，属于本仓库的常规基线分支，与表 1 的 Logic-SNN 结果分别归属。关联仓库 [Conv-SNN-Baselines](https://github.com/13710833172/Conv-SNN-Baselines) 展示常规静态图像基线。
+CIFAR10-DVS 实验使用 **`conv_snn`** 与事件聚合帧，属于本仓库的常规基线分支，与表 1 的 Logic-SNN 结果分别归属。
 
 ## 快速使用
 

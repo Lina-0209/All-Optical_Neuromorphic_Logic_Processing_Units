@@ -4,7 +4,7 @@
 
 [Convolutional Differentiable Logic Gate Networks](https://arxiv.org/abs/2411.04732) — Felix Petersen, Hilde Kuehne, Christian Borgelt, Julian Welzel, and Stefano Ermon, NeurIPS 2024.
 
-Logic-tree synaptic layers adapt the related [Conv-DLGN project](https://github.com/13710833172/Conv-DLGN), preserving the operator ordering, fixed wiring, convolutional tree structure, and argmax gate export while adding spiking execution. This repository does not claim the underlying differentiable logic-gate formulation as its invention.
+Logic-tree synaptic layers adapt the related [Conv-DLGN project](https://github.com/Lina-0209/Conv-DLGN), preserving the operator ordering, fixed wiring, convolutional tree structure, and argmax gate export while adding spiking execution. This repository does not claim the underlying differentiable logic-gate formulation as its invention.
 
 Spiking neurons, ATan surrogate gradients, and reset/execution utilities use [SpikingJelly](https://github.com/fangwei123456/spikingjelly), pinned in requirements.txt to commit `b049197b9589211418940c50031d3b7acb603bd6`.
 

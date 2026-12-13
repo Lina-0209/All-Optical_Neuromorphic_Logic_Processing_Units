@@ -4,7 +4,7 @@
 
 **Discrete-capable logic synapses coupled to spiking temporal dynamics.**
 
-A PyTorch/SpikingJelly implementation combining convolutional and dense differentiable logic gates with LIF/IF membrane dynamics. Logic layers adapt the [Conv-DLGN](https://github.com/13710833172/Conv-DLGN) research implementation; neuron models and surrogate gradients use [SpikingJelly](https://github.com/fangwei123456/spikingjelly). See [attribution](REFERENCE_NOTES.md).
+A PyTorch/SpikingJelly implementation combining convolutional and dense differentiable logic gates with LIF/IF membrane dynamics. Logic layers adapt the [Conv-DLGN](https://github.com/Lina-0209/Conv-DLGN) research implementation; neuron models and surrogate gradients use [SpikingJelly](https://github.com/fangwei123456/spikingjelly). See [attribution](REFERENCE_NOTES.md).
 
 ## Abstract
 
@@ -43,7 +43,7 @@ The argmax class score yields the prediction. Gate export changes the synaptic o
 | `logic_snn` | Static repeated frames | Static repeated frames | — |
 | `conv_snn` | Conventional baseline | Conventional baseline | Event-derived frames |
 
-CIFAR10-DVS is implemented through the **`conv_snn`** path. Conventional static-image baselines are also packaged separately in [Conv-SNN-Baselines](https://github.com/13710833172/Conv-SNN-Baselines).
+CIFAR10-DVS is implemented through the **`conv_snn`** path.
 
 ## Quick start
 
